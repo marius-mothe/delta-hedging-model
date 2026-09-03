@@ -17,7 +17,7 @@ This project implements:
 .
 ├── functions.py                    # Black-Scholes pricing and Greeks
 ├── delta_hedging.py                 # Discrete Delta hedge simulation
-├── hedge_rebalancing.py             # GBM path simulation + rebalancing rate comparison
+├── hedge_rebalancing.py             # GBM series simulation + rebalancing rate comparison
 ├── hedging_attribution_error.py     # Gamma-Theta P&L attribution
 ├── main.py                          # Runs the full pipeline end-to-end
 │
