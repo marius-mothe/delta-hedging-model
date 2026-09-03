@@ -38,5 +38,5 @@ This project implements:
 ```
 
 Each module has two forms:
-- **Scripts (`.py`)** — plain Python modules, functionally identical to the notebooks below but meant for import/CLI use rather than interactive exploration.
-- **Notebooks (`.ipynb`)** — same logic as the scripts, presented in Jupyter notebook form for step-by-step exploration.
+- **Scripts (`.py`)**: plain Python modules, functionally identical to the notebooks below but meant for import/CLI use rather than interactive exploration.
+- **Notebooks (`.ipynb`)**: same logic as the scripts, presented in Jupyter notebook form for step-by-step exploration.
