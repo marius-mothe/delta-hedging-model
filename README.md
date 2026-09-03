@@ -1,4 +1,4 @@
-# delta-hedging-simulator
+# delta-hedging-model
 
 A Python project that simulates discrete Delta hedging of a European option position, decomposes the hedging error into Gamma and Theta contributions, and compares hedge performance across different rebalancing frequencies.
 
