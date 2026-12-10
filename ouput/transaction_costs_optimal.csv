@@ -1,0 +1,7 @@
+Transaction Cost Rate,Number of Rebalances,Hedge,Hedge Volatility,Mean PV Transaction Costs,Mean PV P&L,Std PV P&L,Objective,Mean PV P&L at Hedge Price,Interior Optimum
+0.0005,252,Black-Scholes,0.3,10.9693,-11.1148,13.4115,24.3808,-11.1148,True
+0.0005,252,Leland,0.3124,10.7851,-10.9401,12.8703,23.6554,-1.4575,True
+0.001,126,Black-Scholes,0.3,16.2602,-16.3214,18.9533,35.2135,-16.3214,True
+0.001,126,Leland,0.3174,15.895,-15.9776,18.2593,34.1543,-2.6675,True
+0.005,28,Black-Scholes,0.3,44.7518,-44.9916,41.2457,85.9975,-44.9916,True
+0.005,36,Leland,0.3446,46.6738,-46.4628,35.5634,82.2372,-12.2852,True

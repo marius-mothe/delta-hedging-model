@@ -1,0 +1,6 @@
+Path Volatility,Mean Realised Volatility,Mean PV Hedged P&L,Std PV Hedged P&L,Mean Predicted P&L,Mean Predicted Path Variance P&L,Price Difference P&L
+0.2,0.1994,75.0398,29.8008,74.8664,74.7825,74.6851
+0.25,0.2492,38.0031,25.1547,37.9882,37.8946,37.8245
+0.3,0.299,0.0496,25.3168,0.0,-0.0845,-0.0
+0.35,0.3489,-38.4806,33.6091,-38.6541,-38.727,-38.3682
+0.4,0.3987,-77.386,47.8381,-77.7321,-77.8134,-77.0606
